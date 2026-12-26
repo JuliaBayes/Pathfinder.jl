@@ -11,7 +11,7 @@
 
 An implementation of Pathfinder, [^Zhang2021] a variational method for initializing Markov chain Monte Carlo (MCMC) methods.
 
-Pathfinder.jl began as a personal project by Seth Axen and was developed for a time at [@mlcolab](https://github.com/mlcolab) (University of Tübingen).
+Pathfinder.jl began as a personal project by [Seth Axen](https://github.com/sethaxen) and was developed for a time at [@mlcolab](https://github.com/mlcolab) (University of Tübingen).
 
 [^Zhang2021]: Lu Zhang, Bob Carpenter, Andrew Gelman, Aki Vehtari (2021).
               Pathfinder: Parallel quasi-Newton variational inference.
