@@ -6,6 +6,8 @@ CurrentModule = Pathfinder
 
 This package implements Pathfinder [ZhangPathfinder2021](@citep), a variational method for initializing Markov chain Monte Carlo (MCMC) methods.
 
+Pathfinder.jl began as a personal project by Seth Axen and was developed for a time at [@mlcolab](https://github.com/mlcolab) (University of Tübingen).
+
 ## Single-path Pathfinder
 
 Single-path Pathfinder ([`pathfinder`](@ref)) attempts to return draws in or near the typical set, usually with many fewer gradient evaluations.
